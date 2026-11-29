@@ -62,6 +62,7 @@ pnpm check-out
 echo -e "\n${GREEN}Done.${NC}"
 #section "Update Dependencies"
 #pnpm update --latest
+section "Prisma Contract"
 pnpm prisma contract format
 pnpm prisma contract emit
 # --- Build ---
