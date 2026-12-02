@@ -52,11 +52,14 @@ section "Type-checking"
 if pnpm type-check; then
   TSC_STATUS="✔"
   success "Types OK"
+
 else
   TSC_STATUS="✖"
   fail "TypeScript errors"
   exit 1
 fi
+section "Collect Build Metadata"
+node ./scripts/collect-build-metadata.js
 section "Check Outdated Dependencies"
 pnpm check-out
 echo -e "\n${GREEN}Done.${NC}"
