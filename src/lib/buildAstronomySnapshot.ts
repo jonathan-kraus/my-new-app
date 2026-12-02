@@ -17,16 +17,32 @@ function normalizeTimeString(
   raw: string | null,
   offset: string,
 ): string | null {
-  if (!raw || raw === "-") return null;
+  if (!raw) return null;
 
-  // Already has offset
-  if (/[+-]\d{2}:\d{2}$/.test(raw)) return raw;
+  const match = /^(\d{1,2}):([0-5]\d)(?::([0-5]\d))?([+-]\d{2}:\d{2})?$/.exec(
+    raw.trim(),
+  );
+  if (!match) return null;
 
-  // Add seconds if missing
-  const parts = raw.split(":");
-  if (parts.length === 2) raw = `${raw}:00`;
+  const hours = Number(match[1]);
+  if (hours > 23) return null;
 
-  return `${raw}${offset}`;
+  const time = `${String(hours).padStart(2, "0")}:${match[2]}:${match[3] ?? "00"}`;
+  const timeOffset = match[4] ?? offset;
+  const offsetMatch = /^([+-])(\d{2}):(\d{2})$/.exec(timeOffset);
+  if (!offsetMatch) return null;
+
+  const offsetHours = Number(offsetMatch[2]);
+  const offsetMinutes = Number(offsetMatch[3]);
+  if (
+    offsetHours > 14 ||
+    offsetMinutes > 59 ||
+    (offsetHours === 14 && offsetMinutes !== 0)
+  ) {
+    return null;
+  }
+
+  return `${time}${timeOffset}`;
 }
 
 export async function buildAstronomySnapshot(
