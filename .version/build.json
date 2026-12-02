@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-02T00:01:22.930Z",
+  "timestamp": "2026-12-02T17:18:20.348Z",
   "git": {
-    "commit": "80da8f50889036b8b280222cd462c0ce151d7175",
+    "commit": "2e4dc9237570b3fa0ef0dfae31c084b9bb0433bd",
     "branch": "main"
   },
   "tools": {
     "node": "v26.14.0",
-    "pnpm": "12.25.1",
-    "next": "Next.js v16.4.6",
+    "pnpm": "12.26.0",
+    "next": "Next.js v16.5.0",
     "typescript": "Version 7.1.0-beta",
     "biome": "Version: 2.6.9",
     "openmeteo": "1.2.3",
