@@ -8,6 +8,7 @@ import fs from "node:fs";
 import { createRequire } from "node:module";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { format } from "date-fns";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -37,7 +38,7 @@ function safeVersion(pkg) {
 }
 
 const metadata = {
-  timestamp: new Date().toISOString(),
+  timestamp: format(new Date(), "MM/dd/yy HH:mm"),
   git: {
     commit: run("git rev-parse HEAD"),
     branch: run("git rev-parse --abbrev-ref HEAD"),
