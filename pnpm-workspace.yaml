@@ -5,13 +5,9 @@ packages:
 ignoreWorkspaceRootCheck: true
 minimumReleaseAge: 0
 allowBuilds:
-  "@prisma/engines": true
   esbuild: true
-  msgpackr-extract: false
   prisma: true
   sharp: true
-  unrs-resolver: true
-  workerd: false
 permissions:
   "@prisma/orm-postgres":
     skills: true
