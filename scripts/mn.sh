@@ -61,7 +61,7 @@ fi
 section "Collect Build Metadata"
 node ./scripts/collect-build-metadata.js
 section "Check Outdated Dependencies"
-pnpm check-out
+ pnpm check-out
 echo -e "\n${GREEN}Done.${NC}"
 #section "Update Dependencies"
 #pnpm update --latest
