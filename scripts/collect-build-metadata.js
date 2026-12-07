@@ -60,10 +60,22 @@ const metadata = {
 
 const outDir = path.join(process.cwd(), ".version");
 fs.mkdirSync(outDir, { recursive: true });
+const outFile = path.join(outDir, "build.json");
 
-fs.writeFileSync(
-  path.join(outDir, "build.json"),
-  JSON.stringify(metadata, null, 2),
-);
+// The commit and timestamp change on every run. Only refresh the file when a
+// tracked tool version changes, so ordinary commits do not create metadata churn.
+try {
+  const previous = JSON.parse(fs.readFileSync(outFile, "utf8"));
+  if (JSON.stringify(previous.tools) === JSON.stringify(metadata.tools)) {
+    console.log(
+      "Build tool versions are unchanged; .version/build.json was not updated",
+    );
+    process.exit(0);
+  }
+} catch {
+  // Missing or invalid metadata should be regenerated below.
+}
+
+fs.writeFileSync(outFile, JSON.stringify(metadata, null, 2));
 
 console.log("Build metadata written to .version/build.json");
