@@ -240,6 +240,7 @@ export default function WeatherClient({
                   icon={<Wind size={18} />}
                   label="Wind"
                   value={`${rounded(current.windSpeed)} mph`}
+                  animated={current.windSpeed != null && current.windSpeed > 15}
                 />
                 <Metric
                   icon={<Gauge size={18} />}
@@ -316,15 +317,17 @@ function Metric({
   icon,
   label,
   value,
+  animated = false,
 }: {
   icon: React.ReactNode;
   label: string;
   value: string;
+  animated?: boolean;
 }) {
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
       <div className="flex items-center gap-2 text-cyan-300">
-        {icon}
+        <span className={animated ? "wind-breeze" : undefined}>{icon}</span>
         <span className="text-xs uppercase tracking-wide text-slate-400">
           {label}
         </span>

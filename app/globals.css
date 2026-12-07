@@ -84,6 +84,11 @@ body {
 .wind-breeze {
   animation: breeze 2.5s ease-in-out infinite;
 }
+@media (prefers-reduced-motion: reduce) {
+  .wind-breeze {
+    animation: none;
+  }
+}
 .fade-in {
   animation: fadeIn 0.5s ease-in forwards;
 }
