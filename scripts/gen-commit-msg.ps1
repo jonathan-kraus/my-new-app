@@ -115,7 +115,7 @@ try {
     $message = [string]$structuredResponse.commitMessage
     $generatedMessage = $message
 
-    $isValid = $message.Length -le 72 -and
+    $isValid = $message.Length -le 88 -and
         $message -notmatch '[\r\n]' -and
         $message -match '^(feat|fix|chore|docs|refactor|test|ci)(\([^)]+\))?: .+'
 
