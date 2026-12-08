@@ -18,6 +18,11 @@ export default defineConfig({
     setupFiles: ["./vitest.setup.ts"],
     globals: true,
     environment: "node",
+    server: {
+      deps: {
+        inline: ["next-auth", "next"],
+      },
+    },
 
     include: [
       "app/**/*.test.{ts,tsx}",
