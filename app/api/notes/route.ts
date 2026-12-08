@@ -150,6 +150,7 @@ const POSTHandler = withLogging(async (req: Request) => {
 });
 const PUTHandler = withLogging(async (req: Request) => {
   let jei = 41;
+  const session = await auth();
   const built = await buildUniversalContext(req, "NOTES");
   const N3 = await getConfig("N3");
   await logj({
@@ -160,12 +161,14 @@ const PUTHandler = withLogging(async (req: Request) => {
     line: 155,
     payload: {
       N3,
+      userId: session?.user?.id ?? undefined,
+      sessionEmail: session?.user?.email ?? undefined,
+      sessionUser: session?.user?.name ?? undefined,
     },
     meta: { built: { ...built, eventIndex: ++jei } },
   });
 
   try {
-    const session = await auth();
     if (!session?.user) {
       // await log.api("notes", "Unauthorized Notes PUT");
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
@@ -214,7 +217,9 @@ const PUTHandler = withLogging(async (req: Request) => {
         title: updatedNote?.title,
         isArchived,
         isCompleted,
-        userEmail: email,
+        userId: session.user.id,
+        sessionEmail: email,
+        sessionUser: session.user.name ?? undefined,
       },
       meta: { built: { ...built, eventIndex: ++jei } },
     });

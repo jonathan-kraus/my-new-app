@@ -1,4 +1,5 @@
 import { headers } from "next/headers";
+import { auth } from "@/auth";
 import { logj } from "@/lib/log/logj";
 
 function readProxyStart(value: string | null): number | null {
@@ -59,6 +60,7 @@ export function withRequestTiming<
       const completedAt = Date.now();
       const handlerDurationMs = performance.now() - requestStarted;
       try {
+        const session = await auth().catch(() => null);
         await logj({
           domain: "REQUEST",
           level: didFail ? "error" : "info",
@@ -68,6 +70,9 @@ export function withRequestTiming<
           file: route,
           payload: {
             requestId,
+            userId: session?.user?.id ?? undefined,
+            sessionEmail: session?.user?.email ?? undefined,
+            sessionUser: session?.user?.name ?? undefined,
             method,
             route,
             status,
