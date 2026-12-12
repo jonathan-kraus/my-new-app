@@ -32,7 +32,7 @@ jobs:
       - name: Set up pnpm
         uses: pnpm/setup@v3
         with:
-          version: 12.29.0
+          version: 13.0.0-alpha.0
           runtime: node@26
           cache: true
 

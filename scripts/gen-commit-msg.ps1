@@ -4,7 +4,8 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$diff = git diff --cached
+$diffLines = @(git diff --cached)
+$diff = $diffLines -join [Environment]::NewLine
 $changedFiles = @(git diff --cached --name-only)
 
 if ([string]::IsNullOrWhiteSpace($diff)) {

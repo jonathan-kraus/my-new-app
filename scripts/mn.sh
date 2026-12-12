@@ -34,8 +34,6 @@ else
   success "On main"
   git pull origin main
 fi
-corepack prepare pnpm@latest --activate
-
 # --- Biome ---
 section "Running Biome"
 if pnpm biome check --write .; then
