@@ -29,6 +29,9 @@ export default async function RuntimeAdminPage() {
   const configs = await db8.orm.public.RuntimeConfig.orderBy((config) =>
     config.key.asc(),
   ).all();
+  const editableConfigs = configs.filter(
+    (config) => config.key !== "build.metadata",
+  );
 
   let jei = 0;
   const lastSent =
@@ -57,7 +60,7 @@ export default async function RuntimeAdminPage() {
 
       <p className="text-white/60">Live feature flags & runtime settings</p>
 
-      <ConfigTable configs={configs} />
+      <ConfigTable configs={editableConfigs} />
     </div>
   );
 }

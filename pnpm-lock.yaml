@@ -233,7 +233,7 @@ snapshots:
 				"@radix-ui/react-toggle-group": "1.2.4",
 				"@radix-ui/react-tooltip": "1.4.4",
 				"@react-email/render": {
-					"specifier": "^2.3.1",
+					"specifier": "^2.3.2",
 					"version": "2.3.2",
 				},
 				"@vercel/analytics": "2.0.1",
@@ -261,7 +261,7 @@ snapshots:
 				"react-day-picker": "10.0.2",
 				"react-dom": "19.3.1",
 				"react-email": {
-					"specifier": "^6.11.19",
+					"specifier": "^6.11.20",
 					"version": "6.11.20",
 				},
 				"react-hook-form": "7.93.0",
@@ -269,7 +269,7 @@ snapshots:
 				"react-resizable-panels": "4.27.3",
 				"recharts": "3.11.3",
 				"resend": {
-					"specifier": "^6.43.1",
+					"specifier": "^6.44.0",
 					"version": "6.44.0",
 				},
 				"semver": "7.8.6",
@@ -291,7 +291,7 @@ snapshots:
 			},
 			"devDependencies": {
 				"@biomejs/biome": {
-					"specifier": "^2.6.10",
+					"specifier": "^2.6.11",
 					"version": "2.6.11",
 				},
 				"@tailwindcss/postcss": "4.3.5",
@@ -313,7 +313,7 @@ snapshots:
 				"tailwindcss": "4.3.5",
 				"ts-morph": "28.0.0",
 				"ts-node": "10.9.2",
-				"tsx": "4.23.15",
+				"tsx": "4.23.16",
 				"tw-animate-css": "1.4.0",
 				"typescript": {
 					"specifier": "npm:@typescript/typescript6@^6.0.2",
@@ -4190,7 +4190,7 @@ snapshots:
 		"@ts-morph/common@0.29.1": {
 			"integrity": "sha512-P6hGYQ+taPsxmoY4svs0uFNiaLdOPDE+F5FqTBwoA76x8HmEggQXbEhSo78ZsyrGzUxbQfdr/5P7lHYUHF0r2Q==",
 			"dependencies": {
-				"minimatch": "11.0.12",
+				"minimatch": "11.0.13",
 				"path-browserify": "1.0.1",
 				"tinyglobby": "0.2.17",
 			},
@@ -6102,7 +6102,7 @@ snapshots:
 			"integrity": "sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==",
 			"engines": {"node": "18 || 20 || >=22"},
 			"dependencies": {
-				"minimatch": "11.0.12",
+				"minimatch": "11.0.13",
 				"minipass": "7.1.3",
 				"path-scurry": "3.0.3",
 			},
@@ -6686,8 +6686,8 @@ snapshots:
 			"engines": {"node": ">=18"},
 		},
 
-		"minimatch@11.0.12": {
-			"integrity": "sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==",
+		"minimatch@11.0.13": {
+			"integrity": "sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==",
 			"engines": {"node": "20 || >=22"},
 			"dependencies": {
 				"@isaacs/nonrecursive-glob-match": "1.1.0",
@@ -8378,8 +8378,8 @@ snapshots:
 			"integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==",
 		},
 
-		"tsx@4.23.15": {
-			"integrity": "sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==",
+		"tsx@4.23.16": {
+			"integrity": "sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==",
 			"engines": {"node": ">=18.0.0"},
 			"hasBin": true,
 			"dependencies": {
@@ -8680,7 +8680,7 @@ snapshots:
 				},
 				"tsx": {
 					"specifier": "^4.8.1",
-					"version": "4.23.15",
+					"version": "4.23.16",
 					"optional": true,
 				},
 				"yaml": {

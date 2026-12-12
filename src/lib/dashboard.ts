@@ -1,6 +1,7 @@
 import type { EphemerisSnapshot } from "@/lib/ephemeris/types";
 export const dynamic = "force-dynamic";
 
+import { db8 } from "@/lib/db.prisma8";
 import { getEphemerisSnapshot } from "@/lib/ephemeris/getEphemerisSnapshot";
 import { staticUniversalContext } from "@/lib/log/buildj";
 import { logj } from "@/lib/log/logj";
@@ -66,6 +67,30 @@ export async function getDashboardData(): Promise<DashboardData> {
     ? (astronomyResult.data.snapshot ?? null)
     : null;
 
+  const storedBuild = await db8.orm.public.RuntimeConfig.where({
+    key: "build.metadata",
+  }).first();
+  let build: BuildMetadata = getBuildMetadata() ?? {
+    timestamp: "unknown",
+    git: { commit: "unknown", branch: "unknown" },
+    tools: {
+      node: "unknown",
+      pnpm: "unknown",
+      next: "unknown",
+      typescript: "unknown",
+      biome: "unknown",
+      openmeteo: "unknown",
+      prisma: "unknown",
+    },
+  };
+  if (storedBuild) {
+    try {
+      build = JSON.parse(storedBuild.value) as BuildMetadata;
+    } catch {
+      // Keep the file-backed build metadata as a fallback if the DB value is invalid.
+    }
+  }
+
   if (astronomy) {
     await logDashboardAstronomy(astronomy);
   }
@@ -74,7 +99,7 @@ export async function getDashboardData(): Promise<DashboardData> {
     vercel,
     github,
     astronomy,
-    build: getBuildMetadata(),
+    build,
     system: {
       generatedAt: new Date().toISOString(),
     },
