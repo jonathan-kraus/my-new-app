@@ -249,7 +249,7 @@ snapshots:
 				"input-otp": "1.5.0",
 				"lucide-react": "1.91.0",
 				"luxon": "3.7.2",
-				"mailparser": "3.15.4",
+				"mailparser": "3.15.5",
 				"next": "16.5.1",
 				"next-auth": "5.0.0-beta.32",
 				"next-themes": "0.4.6",
@@ -5588,6 +5588,10 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
+				"@types/supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -6563,8 +6567,8 @@ snapshots:
 			},
 		},
 
-		"linkify-it@6.1.0": {
-			"integrity": "sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==",
+		"linkify-it@6.1.1": {
+			"integrity": "sha512-4B7ffcyxUpKrsCI6Ddj7Mi2t/qFEJ19jlm6NGczifhnKjEaxYdQuasT3XVUrzuL9vwP4GBP+Vjuz5iPew/ftsg==",
 			"dependencies": {
 				"uc.micro": "3.0.0",
 			},
@@ -6620,8 +6624,8 @@ snapshots:
 			},
 		},
 
-		"mailparser@3.15.4": {
-			"integrity": "sha512-Nw1DNeA/jOrfezW5l2trZP4T1p8uCdZdA1wyD2magUIAyyKYp4ZkX/YSQ1g1rCq6oVBpmtNYK8ew5smRBj4+yg==",
+		"mailparser@3.15.5": {
+			"integrity": "sha512-tOLMRilW4zoUc/qB2POK2j8uYSwvhLZ9DUMvcxCAFYSb9iQkXrxvYZns0LST4TPjoIb++sl7qfcypn6srNm3DQ==",
 			"engines": {"node": ">=20.0.0"},
 			"dependencies": {
 				"@zone-eu/mailsplit": "5.4.31",
@@ -6629,8 +6633,8 @@ snapshots:
 				"html-to-text": "10.0.1",
 				"htmlparser2": "10.1.0",
 				"libmime": "5.6.5",
-				"linkify-it": "6.1.0",
-				"nodemailer": "10.6.6",
+				"linkify-it": "6.1.1",
+				"nodemailer": "10.6.7",
 				"punycode.js": "2.3.1",
 				"tlds": "1.261.0",
 			},
@@ -6919,8 +6923,8 @@ snapshots:
 			"hasBin": true,
 		},
 
-		"nodemailer@10.6.6": {
-			"integrity": "sha512-ExGtgSByaI7csV6iLLlyFGMRo8c9xvVR+p8zvnguI4/ndjIHpAiSlA3mK7G6GGzl6IkCUvdt2ibUnf4SBDOHoA==",
+		"nodemailer@10.6.7": {
+			"integrity": "sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==",
 			"engines": {"node": ">=20.0.0"},
 		},
 
@@ -8131,6 +8135,14 @@ snapshots:
 			"engines": {"node": ">= 12.0.0"},
 			"peerDependencies": {
 				"@babel/core": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
 					"specifier": "*",
 					"optional": true,
 				},
