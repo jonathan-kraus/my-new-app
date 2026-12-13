@@ -45,7 +45,7 @@
     "db:seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
-    "@axiomhq/js": "1.8.0",
+    "@axiomhq/js": "2.0.0",
     "@axiomhq/logging": "0.4.1",
     "@axiomhq/nextjs": "^0.4.1",
     "@axiomhq/react": "0.4.1",
@@ -104,7 +104,7 @@
     "qs": "6.17.2",
     "quoted-printable": "1.0.1",
     "react": "19.3.1",
-    "react-day-picker": "10.0.2",
+    "react-day-picker": "10.0.3",
     "react-dom": "19.3.1",
     "react-email": "^6.11.20",
     "react-hook-form": "7.93.0",
