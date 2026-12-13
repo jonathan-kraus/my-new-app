@@ -4,6 +4,7 @@ packages:
   - "services/*"
 ignoreWorkspaceRootCheck: true
 minimumReleaseAge: 0
+virtualStoreType: project
 allowBuilds:
   esbuild: true
   prisma: true
