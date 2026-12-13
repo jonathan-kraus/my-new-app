@@ -37,7 +37,12 @@ try {
 const data = JSON.parse(raw || "{}") as Record<string, OutdatedEntry>;
 const exclusions = {
   latestVersions: new Set(["8.0.0-rc.11"]),
-  names: new Set(["prisma", "@prisma/orm-postgres", "typescript"]),
+  names: new Set([
+    "prisma",
+    "@prisma/orm-postgres",
+    "typescript",
+    "@axiomhq/js",
+  ]),
 };
 const filtered = Object.fromEntries(
   Object.entries(data).filter(([name, pkg]) => {

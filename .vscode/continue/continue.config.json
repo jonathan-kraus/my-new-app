@@ -15,7 +15,7 @@
 
   "tabAutocomplete": {
     "disable": false,
-    "debounceDelay": 50
+    "debounceDelay": 500
   },
 
   "allowAnonymousTelemetry": false

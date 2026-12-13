@@ -1,4 +1,5 @@
 import dotenv from "dotenv";
+import errorEntry from "next/dist/server/typescript/rules/error";
 
 dotenv.config({ path: [".env.local", ".env"], quiet: true });
 // The Node import condition lets CLI scripts use server-only modules.
@@ -9,6 +10,7 @@ try {
     console.log(
       JSON.stringify(
         {
+          errorEntry,
           routes: catalog.routes.length,
           stops: catalog.stops.length,
           patterns: catalog.patterns.length,

@@ -190,7 +190,7 @@ snapshots:
 	"projects": {
 		".": {
 			"dependencies": {
-				"@axiomhq/js": "2.0.0",
+				"@axiomhq/js": "1.8.0",
 				"@axiomhq/logging": "0.4.1",
 				"@axiomhq/nextjs": {
 					"specifier": "^0.4.1",
@@ -407,8 +407,8 @@ snapshots:
 			},
 		},
 
-		"@axiomhq/js@2.0.0": {
-			"integrity": "sha512-mhDH0KLFkDko9ytoltgmch2gOiwE6kY6VWhCmTux9lzL9hmjTej68JeQKwq9GGqOY7xwDsya88bNiTnp/zc8+Q==",
+		"@axiomhq/js@1.8.0": {
+			"integrity": "sha512-VRkqV9XH+pkj8d9eRdw8TuWvXdCkVDMtDOz2rix5UAg7x5SlOeWhUz9fwc0ZgySosMSMA7WP7X0fFX8N/jBHtQ==",
 			"engines": {"node": ">=20"},
 			"dependencies": {
 				"fetch-retry": "6.0.0",
@@ -421,7 +421,7 @@ snapshots:
 			"peerDependencies": {
 				"@axiomhq/js": {
 					"specifier": "^1.0.0",
-					"version": "2.0.0",
+					"version": "1.8.0",
 					"optional": true,
 				},
 				"@types/axiomhq__js": {

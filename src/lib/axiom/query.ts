@@ -42,6 +42,6 @@ function tabularToRows(res: {
 }
 
 export async function queryAxiom(apl: string) {
-  const res = await client.query(apl);
+  const res = await client.query(apl, { format: "tabular" });
   return tabularToRows(res);
 }
