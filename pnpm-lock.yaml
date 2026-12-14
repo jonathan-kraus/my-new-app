@@ -300,7 +300,7 @@ snapshots:
 				"@types/node": "26.6.12",
 				"@types/pg": "8.23.1",
 				"@types/quoted-printable": "1.0.2",
-				"@types/react": "19.3.3",
+				"@types/react": "19.3.4",
 				"@types/react-dom": "19.3.0",
 				"@types/semver": "7.8.0",
 				"@typescript/native": "npm:typescript@7.1.0-beta",
@@ -340,7 +340,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": ">=19.2.0",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-devtools-core": {
@@ -468,7 +468,7 @@ snapshots:
 				},
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -960,7 +960,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -991,7 +991,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -1660,7 +1660,7 @@ snapshots:
 					"optional": true,
 				},
 				"@types/react": {
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"below": true,
 				},
 				"@types/ws": {
@@ -1702,7 +1702,7 @@ snapshots:
 					"optional": true,
 				},
 				"@types/react": {
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"below": true,
 				},
 				"@types/ws": {
@@ -2140,7 +2140,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2175,7 +2175,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2206,7 +2206,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2233,7 +2233,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2260,7 +2260,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2292,7 +2292,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2326,7 +2326,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2360,7 +2360,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2391,7 +2391,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -2406,7 +2406,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2437,7 +2437,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -2452,7 +2452,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2492,7 +2492,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -2507,7 +2507,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2538,7 +2538,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2571,7 +2571,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -2586,7 +2586,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2615,7 +2615,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2651,7 +2651,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -2669,7 +2669,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2696,7 +2696,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2739,7 +2739,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2775,7 +2775,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2816,7 +2816,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2857,7 +2857,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2892,7 +2892,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2920,7 +2920,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2947,7 +2947,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -2974,7 +2974,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3002,7 +3002,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3038,7 +3038,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3075,7 +3075,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3110,7 +3110,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3155,7 +3155,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3182,7 +3182,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3217,7 +3217,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3244,7 +3244,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3277,7 +3277,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3311,7 +3311,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3349,7 +3349,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3381,7 +3381,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3410,7 +3410,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3450,7 +3450,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -3468,7 +3468,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3496,7 +3496,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -3514,7 +3514,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -3529,7 +3529,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -3544,7 +3544,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -3559,7 +3559,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -3577,7 +3577,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3604,7 +3604,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3631,7 +3631,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -3661,7 +3661,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-redux": {
@@ -4342,13 +4342,13 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^19.3.0",
-					"version": "19.3.3",
+					"version": "19.3.4",
 				},
 			},
 		},
 
-		"@types/react@19.3.3": {
-			"integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==",
+		"@types/react@19.3.4": {
+			"integrity": "sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==",
 			"dependencies": {
 				"csstype": "3.2.4",
 			},
@@ -4581,7 +4581,7 @@ snapshots:
 				},
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/remix-run__react": {
@@ -4681,7 +4681,7 @@ snapshots:
 				},
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/svelte": {
@@ -4962,7 +4962,7 @@ snapshots:
 					"optional": true,
 				},
 				"@types/react": {
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"below": true,
 				},
 				"@types/vite": {
@@ -5351,7 +5351,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -5739,7 +5739,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -6227,7 +6227,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -6593,7 +6593,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -6765,7 +6765,7 @@ snapshots:
 				},
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/simplewebauthn__browser": {
@@ -6799,7 +6799,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -6849,7 +6849,7 @@ snapshots:
 				},
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -7298,7 +7298,7 @@ snapshots:
 			"hasBin": true,
 			"peerDependencies": {
 				"@types/react": {
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"below": true,
 				},
 				"@types/ws": {
@@ -7409,7 +7409,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": ">=16.8.0",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -7428,7 +7428,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -7448,7 +7448,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -7498,7 +7498,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -7514,7 +7514,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -7550,7 +7550,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.25 || ^19",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/redux": {
@@ -7579,7 +7579,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -7599,7 +7599,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -7621,7 +7621,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.6 || ^19.0.0",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -7646,7 +7646,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -7676,7 +7676,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -8034,7 +8034,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.0.0 || ^19.0.0",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"@types/react-dom": {
@@ -8148,7 +8148,7 @@ snapshots:
 				},
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"babel-plugin-macros": {
@@ -8178,7 +8178,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -8489,7 +8489,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -8507,7 +8507,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -8526,7 +8526,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
@@ -8545,7 +8545,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
-					"version": "19.3.3",
+					"version": "19.3.4",
 					"optional": true,
 				},
 				"react": {
