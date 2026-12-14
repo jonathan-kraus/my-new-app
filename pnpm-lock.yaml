@@ -286,7 +286,7 @@ snapshots:
 					"specifier": "^14.0.3",
 					"version": "14.0.3",
 				},
-				"vite": "8.4.2",
+				"vite": "8.4.3",
 				"zod": "4.6.7",
 			},
 			"devDependencies": {
@@ -1672,7 +1672,7 @@ snapshots:
 					"below": true,
 				},
 				"vite": {
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"below": true,
 				},
 				"ws": {
@@ -1719,7 +1719,7 @@ snapshots:
 					"optional": true,
 				},
 				"vite": {
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"below": true,
 				},
 				"ws": {
@@ -2046,7 +2046,7 @@ snapshots:
 				},
 				"vite": {
 					"specifier": "^7.0.0 || ^8.0.0",
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"optional": true,
 				},
 			},
@@ -2107,7 +2107,7 @@ snapshots:
 				},
 				"vite": {
 					"specifier": "^7.0.0 || ^8.0.0",
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"optional": true,
 				},
 			},
@@ -4791,7 +4791,7 @@ snapshots:
 				},
 				"vite": {
 					"specifier": "^6.0.0 || ^7.0.0 || ^8.0.0",
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"optional": true,
 				},
 			},
@@ -4980,7 +4980,7 @@ snapshots:
 				},
 				"vite": {
 					"specifier": "^7.0.0 || ^8.0.0",
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"optional": true,
 				},
 				"ws": {
@@ -7330,7 +7330,7 @@ snapshots:
 					"below": true,
 				},
 				"vite": {
-					"version": "8.4.2",
+					"version": "8.4.3",
 					"below": true,
 				},
 				"ws": {
@@ -8598,8 +8598,8 @@ snapshots:
 			},
 		},
 
-		"vite@8.4.2": {
-			"integrity": "sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==",
+		"vite@8.4.3": {
+			"integrity": "sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"hasBin": true,
 			"peerDependencies": {
@@ -8812,7 +8812,7 @@ snapshots:
 				},
 				"vite": {
 					"specifier": "^6.4.0 || ^7.0.0 || ^8.0.0",
-					"version": "8.4.2",
+					"version": "8.4.3",
 				},
 			},
 			"dependencies": {
