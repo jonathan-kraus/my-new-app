@@ -10,7 +10,7 @@ export default async function SideNavNextEvent() {
 
   // If the cron hasn't populated data yet
   if (!today || !tomorrow) {
-    return <SideNavClient nextEventLabel="—" nextEventTime={null} />;
+    return <SideNavClient nextEventLabel="=" nextEventTime={null} />;
   }
 
   const events = buildAstronomyEvents(today, tomorrow);
