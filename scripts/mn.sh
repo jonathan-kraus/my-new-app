@@ -15,6 +15,7 @@ section() {
 success() { echo -e "${GREEN}✔ $1${NC}"; }
 warn()    { echo -e "${YELLOW}⚠ $1${NC}"; }
 fail()    { echo -e "${RED}✖ $1${NC}"; }
+blue()    { echo -e "${BLUE}ℹ $1${NC}"; }
 
 # Summary status variables
 BIOME_STATUS="❔"
@@ -88,7 +89,7 @@ else
   pnpm genmsg
   git commit -F "$(git rev-parse --git-path COMMIT_MSG)"
   COMMIT_STATUS="✔"
-  success "{GREEN}Committed changes"
+  blue "Committed changes"
 fi
 
 # --- Push ---
