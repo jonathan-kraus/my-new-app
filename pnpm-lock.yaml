@@ -269,8 +269,8 @@ snapshots:
 				"react-resizable-panels": "4.27.4",
 				"recharts": "3.11.3",
 				"resend": {
-					"specifier": "^6.45.1",
-					"version": "6.45.1",
+					"specifier": "^6.47.0",
+					"version": "6.47.0",
 				},
 				"semver": "7.8.6",
 				"server-only": "0.0.1",
@@ -5588,6 +5588,10 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
+				"@types/supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -7742,8 +7746,8 @@ snapshots:
 			"integrity": "sha512-AgZ3UOZm3YndfrJ4OYjgrT7bmCm/1iqkjvEfH/oYjzh6PD2qw4QuT3jjnXIrpdt4MTpMXclMT3lXbmRY+XRakw==",
 		},
 
-		"resend@6.45.1": {
-			"integrity": "sha512-nOkol38Oh2P1FFS8BsUOaW5IyiPGluJAsoDZJ6fkoBlwrT7q9iQzfzr65ilfYM7ts0UMPPL4EYInWBcAeBWVfg==",
+		"resend@6.47.0": {
+			"integrity": "sha512-/q7htWn8LinnhiMea2J08OUGBGEl/POCiwJ6V6qVu4Wqu1QQcEImcgWTiBCArHb/B1ek217fK1PsEht2PIAMGA==",
 			"engines": {"node": ">=20"},
 			"peerDependencies": {
 				"@react-email/render": {
@@ -8131,6 +8135,14 @@ snapshots:
 			"engines": {"node": ">= 12.0.0"},
 			"peerDependencies": {
 				"@babel/core": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
 					"specifier": "*",
 					"optional": true,
 				},
