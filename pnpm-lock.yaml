@@ -266,7 +266,7 @@ snapshots:
 				},
 				"react-hook-form": "7.94.0",
 				"react-hot-toast": "2.6.1",
-				"react-resizable-panels": "4.27.5",
+				"react-resizable-panels": "4.27.6",
 				"recharts": "3.11.3",
 				"resend": {
 					"specifier": "^6.50.0",
@@ -3676,7 +3676,7 @@ snapshots:
 				},
 				"react-redux": {
 					"specifier": "^7.2.1 || ^8.1.3 || ^9.0.0",
-					"version": "9.3.1",
+					"version": "9.3.2",
 					"optional": true,
 				},
 			},
@@ -4361,10 +4361,6 @@ snapshots:
 
 		"@types/stack-utils@2.0.3": {
 			"integrity": "sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw==",
-		},
-
-		"@types/use-sync-external-store@0.0.6": {
-			"integrity": "sha512-zFDAD+tlpf2r4asuHEj0XH6pY6i0g5NeAHPn+15wk3BV6JA69eERFXC1gyGThDkVa1zCyKr5jox1+2LbV/AMLg==",
 		},
 
 		"@types/ws@8.18.2": {
@@ -5604,8 +5600,8 @@ snapshots:
 			"integrity": "sha512-qIMFpTMZmny+MMIitAB6D7iVPEorVw6YQRWkvarTkT4tBeSLLiHzcwj6q0MmYSFCiVpiqPJTJEYIrpcPzVEIvg==",
 		},
 
-		"deepmerge-ts@8.0.2": {
-			"integrity": "sha512-uqbvqLUMrc6p0MO+WBRtTxY55hmyh94WRwI5a++PZe54X+bfVh59FSN7uWCBCW1CCVjzjnrwzfI8zidE2obMMw==",
+		"deepmerge-ts@8.0.3": {
+			"integrity": "sha512-akKjGyLp+T+3Qri8/wwvjtQl6AeQFd2Md9+N0l3Qn0Mf1YjM4GtruoE8ZuF8/KEH1dQJN905XhEFTDd9yAuF/Q==",
 			"engines": {"node": ">=16.9.0"},
 		},
 
@@ -6160,7 +6156,7 @@ snapshots:
 			"engines": {"node": ">=20.19.0"},
 			"dependencies": {
 				"@selderee/plugin-htmlparser2": "0.12.0",
-				"deepmerge-ts": "8.0.2",
+				"deepmerge-ts": "8.0.3",
 				"dom-serializer": "2.0.0",
 				"htmlparser2": "10.1.0",
 				"selderee": "0.12.0",
@@ -6950,7 +6946,7 @@ snapshots:
 			"dependencies": {
 				"citty": "0.2.2",
 				"pathe": "2.0.3",
-				"tinyexec": "1.5.1",
+				"tinyexec": "1.6.0",
 			},
 		},
 
@@ -7542,8 +7538,8 @@ snapshots:
 			"integrity": "sha512-RRieF6IyxQBkcK6pP8xOHprLTPW6QjRkbGdImtqNme+/hYVwCZkLQLdlZGOhUqXwkS9IEynaGvPJtv6XB/cz0Q==",
 		},
 
-		"react-redux@9.3.1": {
-			"integrity": "sha512-vxMLT0lalUjbZPkoTepWyKAZbjIIFssNx/CEL9lTfwQBU6XpkGSmCNdcCIrkOBUgB68uftZMnbXVb6DwGnhRKQ==",
+		"react-redux@9.3.2": {
+			"integrity": "sha512-epJxEu+axW2y3O8EwYmRoqYL9/rCc64hLuctha/jeuOIZZknev/n32liFE1gi3tOxJmZ9igUybStBNiNx/mCXg==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.25 || ^19",
@@ -7563,10 +7559,6 @@ snapshots:
 					"version": "5.0.1",
 					"optional": true,
 				},
-			},
-			"dependencies": {
-				"@types/use-sync-external-store": "0.0.6",
-				"use-sync-external-store": "1.7.0",
 			},
 		},
 
@@ -7613,8 +7605,8 @@ snapshots:
 			},
 		},
 
-		"react-resizable-panels@4.27.5": {
-			"integrity": "sha512-XZ0xHXUgs6DKxnRbcadH5NU8E973mOKn4GK816E3WWRWj3ldKgPJ7cWqhLzuDfVrgsj0lirhkm9S1DrbMk53Lw==",
+		"react-resizable-panels@4.27.6": {
+			"integrity": "sha512-EDJa5+6wR5PexavRaAfEShP6cJlYLEuWkTQB/Zx/43Z8iRkq7RZFu/qPtgfiewvOGcMTvV/8PFB9AkMQ46e18w==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.6 || ^19.0.0",
@@ -7708,7 +7700,7 @@ snapshots:
 				"es-toolkit": "1.54.0",
 				"eventemitter3": "5.0.4",
 				"immer": "11.2.15",
-				"react-redux": "9.3.1",
+				"react-redux": "9.3.2",
 				"reselect": "5.2.0",
 				"tiny-invariant": "1.3.3",
 				"use-sync-external-store": "1.7.0",
@@ -8266,8 +8258,8 @@ snapshots:
 			"engines": {"node": ">=20.0.0"},
 		},
 
-		"tinyexec@1.5.1": {
-			"integrity": "sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==",
+		"tinyexec@1.6.0": {
+			"integrity": "sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==",
 			"engines": {"node": ">=18"},
 		},
 
@@ -8815,7 +8807,7 @@ snapshots:
 				"picomatch": "4.0.7",
 				"std-env": "4.3.0",
 				"tinybench": "6.2.5",
-				"tinyexec": "1.5.1",
+				"tinyexec": "1.6.0",
 				"tinyglobby": "0.2.17",
 				"why-is-node-running": "3.2.1",
 			},
