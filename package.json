@@ -12,7 +12,7 @@
     "flatted": "3.6.1",
     "h3": "2.1.2",
     "lodash": "4.18.1",
-    "minimatch": "11.0.19",
+    "minimatch": "11.0.20",
     "picomatch": "4.0.7",
     "serialize-javascript": "7.1.5"
   },
@@ -95,7 +95,7 @@
     "input-otp": "1.5.0",
     "lucide-react": "1.94.0",
     "luxon": "3.7.2",
-    "mailparser": "3.15.6",
+    "mailparser": "3.15.7",
     "next": "16.5.3",
     "next-auth": "5.0.0-beta.32",
     "next-themes": "0.4.6",
@@ -120,7 +120,7 @@
     "tailwind-merge": "3.7.3",
     "temporal-polyfill": "^1.0.9",
     "uuid": "^14.0.3",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "zod": "4.6.7"
   },
   "devDependencies": {
