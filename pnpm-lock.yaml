@@ -249,7 +249,7 @@ snapshots:
 				"input-otp": "1.5.0",
 				"lucide-react": "1.95.0",
 				"luxon": "3.7.2",
-				"mailparser": "3.15.7",
+				"mailparser": "3.15.8",
 				"next": "16.5.3",
 				"next-auth": "5.0.0-beta.32",
 				"next-themes": "0.4.6",
@@ -266,7 +266,7 @@ snapshots:
 				},
 				"react-hook-form": "7.94.0",
 				"react-hot-toast": "2.6.1",
-				"react-resizable-panels": "4.27.7",
+				"react-resizable-panels": "4.28.0",
 				"recharts": "3.11.3",
 				"resend": {
 					"specifier": "^6.50.1",
@@ -311,7 +311,7 @@ snapshots:
 				"js-yaml": "5.6.1",
 				"prisma": "8.0.0-rc.36-dev.202",
 				"tailwindcss": "4.3.5",
-				"ts-morph": "29.0.1",
+				"ts-morph": "29.1.0",
 				"ts-node": "10.9.2",
 				"tsx": "4.23.16",
 				"tw-animate-css": "1.5.0",
@@ -6617,8 +6617,8 @@ snapshots:
 			},
 		},
 
-		"mailparser@3.15.7": {
-			"integrity": "sha512-qWU/h9NAMTICSW5RICE+tRNUrCwJOW8PzdJiGJcK8otaP8KEQGxZN4ZNcAjZChyO2ZdZY4wWJBaHgFUxJmXW3g==",
+		"mailparser@3.15.8": {
+			"integrity": "sha512-prAAk7b+jgLa101SPJlEXvydpDWOg5Yg+j2zOLI3fS1wK12pnj6veFJXbI9H4u4C4Bd1WrMveeiWynPDgFdTXA==",
 			"engines": {"node": ">=20.0.0"},
 			"dependencies": {
 				"@zone-eu/mailsplit": "5.4.32",
@@ -6627,7 +6627,7 @@ snapshots:
 				"htmlparser2": "10.1.0",
 				"libmime": "5.6.5",
 				"linkify-it": "6.1.2",
-				"nodemailer": "10.6.10",
+				"nodemailer": "11.0.1",
 				"punycode.js": "2.3.1",
 				"tlds": "1.261.0",
 			},
@@ -6916,8 +6916,8 @@ snapshots:
 			"hasBin": true,
 		},
 
-		"nodemailer@10.6.10": {
-			"integrity": "sha512-/KBL4vgOhNpd+PHMs/OgZlRE/wcuMi1yQGqL4vewNNqmDxmnHF4QIx7fTdNEOsTpF/HWQPFVvuekno2YQNfA2Q==",
+		"nodemailer@11.0.1": {
+			"integrity": "sha512-y6nTNqy3A8LtVfaRECogaX7A/9fVw1pWmLbfGpWIjVbb1GKIkIS4AtZNKgzNfPeriK5CpP6f1pprnmq/ry32Bw==",
 			"engines": {"node": ">=20.0.0"},
 		},
 
@@ -7605,8 +7605,8 @@ snapshots:
 			},
 		},
 
-		"react-resizable-panels@4.27.7": {
-			"integrity": "sha512-uFTtIfP2ikCi4e9MfSQFkIDEJFQu5QO3Bvg0p5zO4yg/JDn7NDZyaFsxOQG/DJUbaa2kBnckfSlyWxx4DNuzwA==",
+		"react-resizable-panels@4.28.0": {
+			"integrity": "sha512-T3YxqUz7R8izbqt8BWrloyOu7HQqjotpGCTM1YOla+5Zs3dmLk83ZZS8JciDT+cMYN9VKKg6VhfSb6MCBd9DBQ==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.6 || ^19.0.0",
@@ -8291,8 +8291,8 @@ snapshots:
 			"integrity": "sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==",
 		},
 
-		"ts-morph@29.0.1": {
-			"integrity": "sha512-4ETdNsqIwDVdn9t28qxSLvn3hcvBU6TQ8pWq/vJ9J8ZWjORNyAd0nHAI7DYGQpza9BXpZRC0QH1cOLN/Ntrinw==",
+		"ts-morph@29.1.0": {
+			"integrity": "sha512-RZzXwnYyWvrgAkuDwom7zz6WsSjzY3/P6kw5cAhhl8efMpsKvC0DMZ4KgKJj2oWVmsIvCDGjrsfFPKNntm1zYg==",
 			"dependencies": {
 				"@ts-morph/common": "0.30.0",
 				"code-block-writer": "13.0.3",
