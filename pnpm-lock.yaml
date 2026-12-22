@@ -247,7 +247,7 @@ snapshots:
 				"embla-carousel-react": "8.6.0",
 				"fast-uri": "4.2.4",
 				"input-otp": "1.5.0",
-				"lucide-react": "1.94.0",
+				"lucide-react": "1.95.0",
 				"luxon": "3.7.2",
 				"mailparser": "3.15.7",
 				"next": "16.5.3",
@@ -6581,8 +6581,8 @@ snapshots:
 			"engines": {"node": "20 || >=22"},
 		},
 
-		"lucide-react@1.94.0": {
-			"integrity": "sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==",
+		"lucide-react@1.95.0": {
+			"integrity": "sha512-fPg1dm4dSJH0dxfjPSm08KfAXWxOm4p/uUJABiN4usg3fYueVD7pMkp7ndtHigv84aKGSTQFnpdN41f8cP0Bfg==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
