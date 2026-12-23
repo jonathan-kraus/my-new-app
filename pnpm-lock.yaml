@@ -8125,14 +8125,6 @@ snapshots:
 					"specifier": "*",
 					"optional": true,
 				},
-				"@types/babel-plugin-macros": {
-					"specifier": "*",
-					"optional": true,
-				},
-				"@types/babel__core": {
-					"specifier": "*",
-					"optional": true,
-				},
 				"@types/react": {
 					"specifier": "*",
 					"version": "19.3.4",
