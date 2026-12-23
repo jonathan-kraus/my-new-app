@@ -247,7 +247,7 @@ snapshots:
 				"embla-carousel-react": "8.6.0",
 				"fast-uri": "4.2.4",
 				"input-otp": "1.5.0",
-				"lucide-react": "1.95.0",
+				"lucide-react": "1.96.0",
 				"luxon": "3.7.2",
 				"mailparser": "3.15.9",
 				"next": "16.5.3",
@@ -260,18 +260,12 @@ snapshots:
 				"react": "19.3.1",
 				"react-day-picker": "10.0.3",
 				"react-dom": "19.3.1",
-				"react-email": {
-					"specifier": "^6.11.21",
-					"version": "6.11.21",
-				},
+				"react-email": "6.11.23",
 				"react-hook-form": "7.94.0",
 				"react-hot-toast": "2.6.1",
 				"react-resizable-panels": "4.28.0",
 				"recharts": "3.11.3",
-				"resend": {
-					"specifier": "^6.51.0",
-					"version": "6.51.0",
-				},
+				"resend": "6.51.2",
 				"semver": "7.8.6",
 				"server-only": "0.0.1",
 				"sharp": "0.35.6",
@@ -6581,8 +6575,8 @@ snapshots:
 			"engines": {"node": "20 || >=22"},
 		},
 
-		"lucide-react@1.95.0": {
-			"integrity": "sha512-fPg1dm4dSJH0dxfjPSm08KfAXWxOm4p/uUJABiN4usg3fYueVD7pMkp7ndtHigv84aKGSTQFnpdN41f8cP0Bfg==",
+		"lucide-react@1.96.0": {
+			"integrity": "sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "*",
@@ -7434,8 +7428,8 @@ snapshots:
 			},
 		},
 
-		"react-email@6.11.21": {
-			"integrity": "sha512-QtBVpSK8HG/vj5oOYpufHGHvO5MEFaarYKxzPWVnaATm/5EzhooeWknWkeW7neyDCdPINilfnNY2VEje+CJO7A==",
+		"react-email@6.11.23": {
+			"integrity": "sha512-gFHc3FDxXlOzLeF2r4sjIoWDEgd6cSIdOu2F2LByNcRhzySiXBJlKkB4P0y07krXkbj/wdRVcZsJ5Np4Kk4gSQ==",
 			"engines": {"node": ">=20.19.0"},
 			"hasBin": true,
 			"peerDependencies": {
@@ -7739,8 +7733,8 @@ snapshots:
 			"integrity": "sha512-ctMQkknXkJENJBshtyFPQ649/icfW2AwdPI5yKPUaRXeCgjm0a+TSfVv+KCin5BrvMp6j58VCnfU4gDXiFEQEQ==",
 		},
 
-		"resend@6.51.0": {
-			"integrity": "sha512-ImQWhf6WUEDeegxLZfJX0whgJWA2E9H27rXpb9OFXqMi6hjXec4YD84/qDsgmCk98deEvNKFT3xH91w2LmbRnw==",
+		"resend@6.51.2": {
+			"integrity": "sha512-SG+QU7OrPSetQ+4IdL37cfn9wKC9XZeZvudV7cAcBopzZEvG1d/1lOigvcTyPuRROY4o7fqrXssi778D1+eu/w==",
 			"engines": {"node": ">=20"},
 			"peerDependencies": {
 				"@react-email/render": {
@@ -8128,6 +8122,14 @@ snapshots:
 			"engines": {"node": ">= 12.0.0"},
 			"peerDependencies": {
 				"@babel/core": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
 					"specifier": "*",
 					"optional": true,
 				},
