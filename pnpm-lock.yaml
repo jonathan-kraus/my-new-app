@@ -263,7 +263,7 @@ snapshots:
 				"react-email": "6.11.23",
 				"react-hook-form": "7.94.0",
 				"react-hot-toast": "2.6.1",
-				"react-resizable-panels": "4.28.0",
+				"react-resizable-panels": "4.28.1",
 				"recharts": "3.11.3",
 				"resend": "6.51.2",
 				"semver": "7.8.6",
@@ -5579,6 +5579,10 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
+				"@types/supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -7599,8 +7603,8 @@ snapshots:
 			},
 		},
 
-		"react-resizable-panels@4.28.0": {
-			"integrity": "sha512-T3YxqUz7R8izbqt8BWrloyOu7HQqjotpGCTM1YOla+5Zs3dmLk83ZZS8JciDT+cMYN9VKKg6VhfSb6MCBd9DBQ==",
+		"react-resizable-panels@4.28.1": {
+			"integrity": "sha512-MhZDec3uecjpBppPfxTWovfVNHXaH4mojLmoOPUIjqvo/KHTyRa9xpXM9PbPIRRaaRj7z5cSPVqKViZI1aK6tA==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.6 || ^19.0.0",
@@ -8122,6 +8126,14 @@ snapshots:
 			"engines": {"node": ">= 12.0.0"},
 			"peerDependencies": {
 				"@babel/core": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
 					"specifier": "*",
 					"optional": true,
 				},
