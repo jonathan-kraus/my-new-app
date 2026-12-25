@@ -17,17 +17,19 @@ canonical value are used. Explicitly noncanonical patterns are never promoted.
 Live arrival predictions remain unchanged.
 
 The nullable `MbtaPattern.canonical` column preserves MBTA's true/false/unknown
-designation. Apply the canonical-field migration before deploying the updated
-client, then refresh the catalog to populate it. Existing rows use the typical
-service fallback until their first refresh.
+designation. Existing rows use the typical-service fallback until the catalog is
+refreshed and populated with canonical metadata.
 
 ## Database setup prisma 8
 
-The MBTA catalog shares the application's Prisma 8 contract, connection pool,
-and migration history. All current models live in `prisma8/contract.prisma`,
-generated types in `generated/prisma8`, and migrations in `migrations/app`.
-The CLI loads `.env.local` before `.env`, matching the Next.js development app.
-Use the default configuration for all schema changes:
+The MBTA catalog shares the application's Prisma 8 contract and connection pool.
+All current models live in `prisma8/contract.prisma`; emitted types and runtime
+metadata live in `generated/prisma8`. The live Neon database is signed against
+this contract. The repository currently has no migration packages; Prisma can
+create a baseline when the next schema change needs a migration. The CLI loads
+`.env.local` before `.env`, matching the Next.js development app.
+
+After changing the contract, emit it and plan the migration:
 
 ```sh
 pnpm exec prisma contract emit
@@ -36,10 +38,8 @@ pnpm exec prisma migration plan --name describe_your_change
 pnpm exec prisma db migrate --advance-ref db
 ```
 
-Generated files, migration packages, snapshots, and the `db` ref are committed
-together. The default `app` marker now describes the full application schema.
-See [Neon schema adoption](neon-schema-adoption.md) for the historical checkpoint
-and the one-time setup for another database that already contains these tables.
+Commit the contract and emitted files together. Review the first generated
+baseline and any following schema change before applying it.
 
 ## Initial import and manual refresh
 
