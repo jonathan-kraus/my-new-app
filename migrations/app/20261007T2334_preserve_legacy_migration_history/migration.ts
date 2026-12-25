@@ -4,12 +4,12 @@ import {
   MigrationCLI,
   rawSql,
 } from "@prisma/orm-postgres/migration";
-import type { Contract as End } from "../../snapshots/656655d9f264ca30e08ad333627ff618335eed59d37047e4ea2067164c6b0dae/contract";
-import endContract from "../../snapshots/656655d9f264ca30e08ad333627ff618335eed59d37047e4ea2067164c6b0dae/contract.json" with {
+import type { Contract as Start } from "../../snapshots/0d5d763cb692392e709286ed89ff0d03d8daac4d47ee2fedb25a15732d5d5ece/contract";
+import startContract from "../../snapshots/0d5d763cb692392e709286ed89ff0d03d8daac4d47ee2fedb25a15732d5d5ece/contract.json" with {
   type: "json",
 };
-import type { Contract as Start } from "../../snapshots/f27602ec8284d9ee15fd4f93e9a65d447b91cbb848c8ff27a5261cadcda27efc/contract";
-import startContract from "../../snapshots/f27602ec8284d9ee15fd4f93e9a65d447b91cbb848c8ff27a5261cadcda27efc/contract.json" with {
+import type { Contract as End } from "../../snapshots/74d46fa37171f1f6f79e4baeaa15090b21df91f009b2cb8aba47185791f37fe2/contract";
+import endContract from "../../snapshots/74d46fa37171f1f6f79e4baeaa15090b21df91f009b2cb8aba47185791f37fe2/contract.json" with {
   type: "json",
 };
 

@@ -1,4 +1,4 @@
 // Immutable historical checkpoint for adopting existing databases; not the app contract.
-export { default } from "../migrations/snapshots/095c12ed1e8b26897e2a1e7573009635ae889450806cefb2db40a9c04c066e7a/contract.json" with {
+export { default } from "../migrations/snapshots/c303f01db374744bae0c5717335879ffb7abe1d9c25660d612c4aa0de6f60a36/contract.json" with {
   type: "json",
 };
