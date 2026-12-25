@@ -249,7 +249,7 @@ snapshots:
 				"input-otp": "1.5.0",
 				"lucide-react": "1.96.0",
 				"luxon": "3.7.2",
-				"mailparser": "3.15.9",
+				"mailparser": "3.15.10",
 				"next": "16.5.3",
 				"next-auth": "5.0.0-beta.32",
 				"next-themes": "0.4.6",
@@ -4836,8 +4836,8 @@ snapshots:
 			},
 		},
 
-		"@zone-eu/mailsplit@5.4.32": {
-			"integrity": "sha512-rgc7rw0RKULHxjPA5Y6wObazknb9vWAPmx2+wkF5WiDcQ8NIQHLcLyJ0lNYL4NeSiAc8LRngrJougu4T5BneFg==",
+		"@zone-eu/mailsplit@5.4.33": {
+			"integrity": "sha512-KG45rlPJ35syyKl7mnCEKIkdiKE5+zc5T64zj1DY5zOPO/3cCPn+wWU8k8xopAJoB/n6B7w/CH4m6TmtJ3rgPQ==",
 			"engines": {"node": ">=20.0.0"},
 			"dependencies": {
 				"libbase64": "1.4.1",
@@ -6615,11 +6615,11 @@ snapshots:
 			},
 		},
 
-		"mailparser@3.15.9": {
-			"integrity": "sha512-XbzTSwignX8vTfWoRLMxpTAwyMzM8Sr+cwhfYnXyvCcj6Qi6Snbm7Qu7OA74qE7CksxFLkT/5e9GjoDlXzu14Q==",
+		"mailparser@3.15.10": {
+			"integrity": "sha512-JqxLhwo5Zus83ZFlunxoWXM9JqOBW68Xz7U5LVPC1o2XYgefnEV8YcYWF5l+R3bJKobCgxuIHOnOc3QcrX+Vfg==",
 			"engines": {"node": ">=20.0.0"},
 			"dependencies": {
-				"@zone-eu/mailsplit": "5.4.32",
+				"@zone-eu/mailsplit": "5.4.33",
 				"he": "1.2.0",
 				"html-to-text": "10.0.1",
 				"htmlparser2": "10.1.0",
