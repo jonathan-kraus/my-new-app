@@ -305,7 +305,7 @@ snapshots:
 				"js-yaml": "5.6.1",
 				"prisma": "8.0.0-rc.36-dev.202",
 				"tailwindcss": "4.3.5",
-				"ts-morph": "29.1.0",
+				"ts-morph": "29.1.1",
 				"ts-node": "10.9.2",
 				"tsx": "4.23.16",
 				"tw-animate-css": "1.5.0",
@@ -5579,6 +5579,10 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
+				"@types/supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -8123,6 +8127,14 @@ snapshots:
 					"specifier": "*",
 					"optional": true,
 				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"@types/react": {
 					"specifier": "*",
 					"version": "19.3.4",
@@ -8287,8 +8299,8 @@ snapshots:
 			"integrity": "sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==",
 		},
 
-		"ts-morph@29.1.0": {
-			"integrity": "sha512-RZzXwnYyWvrgAkuDwom7zz6WsSjzY3/P6kw5cAhhl8efMpsKvC0DMZ4KgKJj2oWVmsIvCDGjrsfFPKNntm1zYg==",
+		"ts-morph@29.1.1": {
+			"integrity": "sha512-kMrxKeOU/Uo4lqv6nieSW62h3QjYGT712tt9s/9ipszFbQeG5MFceFi6W1zK8+f3z/mXPmvDZlO/JIgbEYMZfg==",
 			"dependencies": {
 				"@ts-morph/common": "0.30.0",
 				"code-block-writer": "13.0.3",
