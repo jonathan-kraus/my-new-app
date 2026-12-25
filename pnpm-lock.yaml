@@ -5579,10 +5579,6 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
-				"@types/supports-color": {
-					"specifier": "*",
-					"optional": true,
-				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -8126,14 +8122,6 @@ snapshots:
 			"engines": {"node": ">= 12.0.0"},
 			"peerDependencies": {
 				"@babel/core": {
-					"specifier": "*",
-					"optional": true,
-				},
-				"@types/babel-plugin-macros": {
-					"specifier": "*",
-					"optional": true,
-				},
-				"@types/babel__core": {
 					"specifier": "*",
 					"optional": true,
 				},
