@@ -199,7 +199,7 @@ const PUTHandler = withLogging(async (req: Request) => {
     const updated = await db8.orm.public.Note.where({
       id,
       userEmail: email,
-    }).update(updateData);
+    }).updateFirst(updateData);
 
     if (!updated) {
       return NextResponse.json({ error: "Note not found" }, { status: 404 });
@@ -278,7 +278,7 @@ const DELETEHandler = withLogging(async (req: Request) => {
     const deleted = await db8.orm.public.Note.where({
       id,
       userEmail: email,
-    }).delete();
+    }).deleteFirst();
 
     if (!deleted) {
       return NextResponse.json({ error: "Note not found" }, { status: 404 });

@@ -32,9 +32,7 @@ export async function setConfig(key: string, value: RuntimeValue) {
       value: stringValue,
       updatedAt: now,
     },
-    conflictOn: {
-      key,
-    },
+    conflictOn: ["key"],
   });
 
   return parseValue(row.value);
@@ -43,7 +41,7 @@ export async function setConfig(key: string, value: RuntimeValue) {
 export async function deleteConfig(key: string) {
   await db8.orm.public.RuntimeConfig.where({
     key,
-  }).delete();
+  }).deleteFirst();
 }
 
 function parseValue(v: string): RuntimeValue {

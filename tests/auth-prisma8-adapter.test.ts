@@ -8,8 +8,9 @@ const mocks = vi.hoisted(() => {
     include: vi.fn().mockReturnThis(),
     first: vi.fn(),
     create: vi.fn(),
-    update: vi.fn(),
-    delete: vi.fn(),
+    updateFirst: vi.fn(),
+    deleteFirst: vi.fn(),
+    deleteAll: vi.fn(),
   });
   const models = { User: model(), Account: model(), Session: model() };
   return {
@@ -98,7 +99,7 @@ describe("Prisma8Adapter", () => {
 
   it("converts session creation and renewal dates without shifting time zones", async () => {
     mocks.Session.create.mockImplementation(async (row) => row);
-    mocks.Session.update.mockImplementation(async (row) => ({
+    mocks.Session.updateFirst.mockImplementation(async (row) => ({
       sessionToken: "token",
       userId: user.id,
       ...row,
@@ -109,23 +110,27 @@ describe("Prisma8Adapter", () => {
     expect(
       await adapter.updateSession!({ sessionToken: "token", expires: date }),
     ).toEqual(session);
-    expect(mocks.Session.update.mock.calls[0]![0].expires.toString()).toBe(
+    expect(mocks.Session.updateFirst.mock.calls[0]![0].expires.toString()).toBe(
       timestamp.toString(),
     );
-    expect(mocks.Session.update.mock.calls[0]![0]).not.toHaveProperty("userId");
+    expect(mocks.Session.updateFirst.mock.calls[0]![0]).not.toHaveProperty(
+      "userId",
+    );
   });
 
   it("preserves omitted user fields and supports clearing emailVerified", async () => {
-    mocks.User.update.mockResolvedValue({ ...user, emailVerified: null });
+    mocks.User.updateFirst.mockResolvedValue({ ...user, emailVerified: null });
     await Prisma8Adapter().updateUser!({ id: user.id, emailVerified: null });
-    expect(mocks.User.update).toHaveBeenCalledWith({ emailVerified: null });
+    expect(mocks.User.updateFirst).toHaveBeenCalledWith({
+      emailVerified: null,
+    });
   });
 
   it("returns null for missing users, accounts, and sessions", async () => {
     mocks.User.first.mockResolvedValue(undefined);
     mocks.Account.first.mockResolvedValue(undefined);
     mocks.Session.first.mockResolvedValue(undefined);
-    mocks.Session.update.mockResolvedValue(null);
+    mocks.Session.updateFirst.mockResolvedValue(null);
     const adapter = Prisma8Adapter();
     expect(await adapter.getUser!("missing")).toBeNull();
     expect(await adapter.getUserByEmail!("missing@example.com")).toBeNull();
@@ -148,11 +153,11 @@ describe("Prisma8Adapter", () => {
     expect(mocks.Session.where).toHaveBeenCalledWith({ userId: user.id });
     expect(mocks.Account.where).toHaveBeenCalledWith({ userId: user.id });
     expect(mocks.User.where).toHaveBeenCalledWith({ id: user.id });
-    expect(mocks.Session.delete.mock.invocationCallOrder[0]).toBeLessThan(
-      mocks.Account.delete.mock.invocationCallOrder[0]!,
+    expect(mocks.Session.deleteAll.mock.invocationCallOrder[0]).toBeLessThan(
+      mocks.Account.deleteAll.mock.invocationCallOrder[0]!,
     );
-    expect(mocks.Account.delete.mock.invocationCallOrder[0]).toBeLessThan(
-      mocks.User.delete.mock.invocationCallOrder[0]!,
+    expect(mocks.Account.deleteAll.mock.invocationCallOrder[0]).toBeLessThan(
+      mocks.User.deleteFirst.mock.invocationCallOrder[0]!,
     );
   });
 });

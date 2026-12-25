@@ -6,7 +6,7 @@ const mocks = vi.hoisted(() => ({
   where: vi.fn().mockReturnThis(),
   first: vi.fn(),
   create: vi.fn(),
-  update: vi.fn(),
+  updateFirst: vi.fn(),
   log: vi.fn(),
 }));
 vi.mock("@/lib/db.prisma8", () => ({
@@ -49,7 +49,7 @@ beforeEach(() => {
   vi.stubEnv("GITHUB_WEBHOOK_SECRET", "test-secret");
   mocks.first.mockResolvedValue(null);
   mocks.create.mockResolvedValue({});
-  mocks.update.mockResolvedValue({});
+  mocks.updateFirst.mockResolvedValue({});
   mocks.log.mockResolvedValue(undefined);
 });
 afterEach(() => vi.unstubAllEnvs());
@@ -59,7 +59,7 @@ it.each([false, true])(
   async (existing) => {
     mocks.first.mockResolvedValue(existing ? { id: "stored-123" } : null);
     expect((await POST(request())).status).toBe(200);
-    const write = existing ? mocks.update : mocks.create;
+    const write = existing ? mocks.updateFirst : mocks.create;
     expect(write).toHaveBeenCalledOnce();
     const saved = write.mock.calls[0]![0];
     expect(saved).not.toHaveProperty("prNumber");
@@ -111,7 +111,7 @@ it("rejects invalid signatures without writing", async () => {
   req.headers.set("x-hub-signature-256", "invalid");
   expect((await POST(req)).status).toBe(401);
   expect(mocks.create).not.toHaveBeenCalled();
-  expect(mocks.update).not.toHaveBeenCalled();
+  expect(mocks.updateFirst).not.toHaveBeenCalled();
 });
 
 it("logs database failures and preserves the failure for webhook retries", async () => {

@@ -14,7 +14,7 @@ async function main() {
         "The specified user must exist and have an email address.",
       );
     await tx.orm.public.UserRole.upsert({
-      conflictOn: { email: user.email },
+      conflictOn: ["email"],
       create: { email: user.email, role: "admin" },
       update: { role: "admin" },
     });

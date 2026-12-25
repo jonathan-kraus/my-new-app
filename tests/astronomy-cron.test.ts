@@ -33,7 +33,7 @@ vi.mock("@/lib/db.prisma8", () => {
     },
     first: mocks.first,
     create: mocks.create,
-    update: mocks.update,
+    updateFirst: mocks.update,
   };
   return {
     db8: {

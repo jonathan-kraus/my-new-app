@@ -1,7 +1,7 @@
 {
-  "timestamp": "12/22/26 19:48",
+  "timestamp": "12/25/26 14:29",
   "git": {
-    "commit": "8739033b34d382a9c683c1777e1c59f7429f41d8",
+    "commit": "2de9662c53002df1a00afbdfef9d2aad5cac8acf",
     "branch": "main"
   },
   "tools": {
@@ -11,6 +11,6 @@
     "typescript": "Version 7.1.2",
     "biome": "Version: 2.6.12",
     "openmeteo": "1.2.3",
-    "prisma": "8.0.0-rc.36-dev.202"
+    "prisma": "8.0.1"
   }
 }

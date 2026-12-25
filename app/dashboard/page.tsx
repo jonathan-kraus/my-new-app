@@ -232,7 +232,7 @@ export default async function DashboardPage() {
         for (const name of verifyNames) {
           await tx.orm.public.ToolVersion.where({
             name,
-          }).update({
+          }).updateFirst({
             verifiedAt: timestampString(new Date().toISOString()),
           });
         }
@@ -284,7 +284,7 @@ export default async function DashboardPage() {
 
         await tx.orm.public.ToolVersion.where({
           name,
-        }).update({
+        }).updateFirst({
           version,
           addedAt: timestampString(new Date().toISOString()),
           verifiedAt: timestampString(new Date().toISOString()),

@@ -68,7 +68,7 @@ const POSTHandler = withLogging(async (req: Request) => {
     ).first();
 
     if (existing) {
-      await db8.orm.public.GithubEvent.where({ id: existing.id }).update(
+      await db8.orm.public.GithubEvent.where({ id: existing.id }).updateFirst(
         normalized8,
       );
     } else {

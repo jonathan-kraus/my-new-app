@@ -24,7 +24,7 @@ try {
     } else {
       await db8.orm.public.RuntimeConfig.where({
         key: "build.metadata",
-      }).update({
+      }).updateFirst({
         value,
         updatedAt: now,
       });

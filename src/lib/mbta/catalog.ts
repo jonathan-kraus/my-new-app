@@ -168,7 +168,7 @@ export async function publishMbtaCatalog(
       patternCount: catalog.patterns.length,
     };
     await tx.orm.public.MbtaSyncState.upsert({
-      conflictOn: { id: "catalog" },
+      conflictOn: ["id"],
       create: { id: "catalog", ...values },
       update: values,
     });
@@ -190,7 +190,7 @@ export async function recordMbtaSyncFailure(startedAt: string) {
         "Refresh failed. The previous catalog has been retained. Check the server logs and retry.",
     };
     await tx.orm.public.MbtaSyncState.upsert({
-      conflictOn: { id: "catalog" },
+      conflictOn: ["id"],
       create: {
         id: "catalog",
         ...values,

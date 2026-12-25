@@ -121,9 +121,9 @@ export async function runDbTableStats(_ctx: {
       };
 
       if (existing) {
-        await db8.orm.public.DbTableStats.where({ id: existing.id }).update(
-          values,
-        );
+        await db8.orm.public.DbTableStats.where({
+          id: existing.id,
+        }).updateFirst(values);
       } else {
         await db8.orm.public.DbTableStats.create({
           id: createId(),

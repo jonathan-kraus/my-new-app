@@ -4,7 +4,7 @@ const query = vi.hoisted(() => ({
   where: vi.fn().mockReturnThis(),
   first: vi.fn(),
   upsert: vi.fn(),
-  delete: vi.fn(),
+  deleteFirst: vi.fn(),
 }));
 vi.mock("@/lib/db.prisma8", () => ({
   db8: { orm: { public: { RuntimeConfig: query } } },
@@ -62,7 +62,7 @@ describe("c", () => {
       expect(result).toBe(123);
 
       expect(query.upsert).toHaveBeenCalledWith({
-        conflictOn: { key: "num" },
+        conflictOn: ["key"],
         update: { value: "123", updatedAt: expect.any(String) },
         create: { key: "num", value: "123", updatedAt: expect.any(String) },
       });
@@ -74,7 +74,7 @@ describe("c", () => {
       await deleteConfig("foo");
 
       expect(query.where).toHaveBeenCalledWith({ key: "foo" });
-      expect(query.delete).toHaveBeenCalledWith();
+      expect(query.deleteFirst).toHaveBeenCalledWith();
     });
   });
 });

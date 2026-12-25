@@ -122,7 +122,7 @@ async function GETHandler(_req: NextRequest) {
       if (existing) {
         await db8.orm.public.AstronomySnapshot.where({
           id: existing.id,
-        }).update(row);
+        }).updateFirst(row);
       } else {
         await db8.orm.public.AstronomySnapshot.create({
           ...row,

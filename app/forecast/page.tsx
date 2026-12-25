@@ -50,9 +50,7 @@ export async function generateMetadata() {
       value: stringValue,
       updatedAt: now,
     },
-    conflictOn: {
-      key,
-    },
+    conflictOn: ["key"],
   });
   console.log(`Upserted row: ${JSON.stringify(row)}`); // Log the upserted row for debugging
   return { title: `Forecast - ${temperature}°F` };

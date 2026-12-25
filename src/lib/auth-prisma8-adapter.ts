@@ -83,7 +83,7 @@ export function Prisma8Adapter(): Adapter {
       return row?.user ? toUser(row.user) : null;
     },
     async updateUser({ id, ...data }) {
-      const row = await User.where({ id }).update({
+      const row = await User.where({ id }).updateFirst({
         ...(data.name !== undefined && { name: data.name }),
         ...(data.email !== undefined && { email: data.email }),
         ...(data.image !== undefined && { image: data.image }),
@@ -99,9 +99,9 @@ export function Prisma8Adapter(): Adapter {
     async deleteUser(id) {
       // The current database uses RESTRICT foreign keys, so remove dependents first.
       await db8.transaction(async (tx) => {
-        await tx.orm.public.Session.where({ userId: id }).delete();
-        await tx.orm.public.Account.where({ userId: id }).delete();
-        await tx.orm.public.User.where({ id }).delete();
+        await tx.orm.public.Session.where({ userId: id }).deleteAll();
+        await tx.orm.public.Account.where({ userId: id }).deleteAll();
+        await tx.orm.public.User.where({ id }).deleteFirst();
       });
     },
     async linkAccount(data) {
@@ -127,7 +127,7 @@ export function Prisma8Adapter(): Adapter {
       return row ? toAccount(row) : null;
     },
     async unlinkAccount(key) {
-      await Account.where(key).delete();
+      await Account.where(key).deleteFirst();
     },
     async createSession(data) {
       return toSession(
@@ -146,7 +146,7 @@ export function Prisma8Adapter(): Adapter {
         : null;
     },
     async updateSession({ sessionToken, ...data }) {
-      const row = await Session.where({ sessionToken }).update({
+      const row = await Session.where({ sessionToken }).updateFirst({
         ...(data.userId !== undefined && { userId: data.userId }),
         ...(data.expires !== undefined && {
           expires: toTimestamp(data.expires),
@@ -155,7 +155,7 @@ export function Prisma8Adapter(): Adapter {
       return row ? toSession(row) : null;
     },
     async deleteSession(sessionToken) {
-      await Session.where({ sessionToken }).delete();
+      await Session.where({ sessionToken }).deleteFirst();
     },
   };
 }
