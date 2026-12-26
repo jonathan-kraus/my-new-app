@@ -249,7 +249,7 @@ snapshots:
 				"input-otp": "1.5.0",
 				"lucide-react": "1.96.0",
 				"luxon": "3.7.2",
-				"mailparser": "3.15.13",
+				"mailparser": "3.15.14",
 				"next": "16.5.3",
 				"next-auth": "5.0.0-beta.32",
 				"next-themes": "0.4.6",
@@ -7335,15 +7335,15 @@ snapshots:
 			},
 		},
 
-		"mailparser@3.15.13": {
-			"integrity": "sha512-2l88zaqoP5qyUaIgJsqRaChfTAbvCqDqUbr0/JLrH3jm2/m0ZwDOaUpcabdhCSMYWAZtU/hQmvU3q/pLwxYTaQ==",
+		"mailparser@3.15.14": {
+			"integrity": "sha512-HiqN0bZdh+dSjcPOMImLMGlQW5YwPT2aXTAZzrY1pJzu+1S5VawHEkunnwz3hzW0BxfrTxrecbj5BgnphyQ2Og==",
 			"engines": {"node": ">=20.0.0"},
 			"dependencies": {
 				"@zone-eu/mailsplit": "5.4.33",
 				"he": "1.2.0",
 				"libmime": "5.6.5",
 				"linkify-it": "6.1.2",
-				"nodemailer": "11.3.0",
+				"nodemailer": "11.4.0",
 				"punycode.js": "2.3.1",
 				"tlds": "1.261.0",
 			},
@@ -7651,8 +7651,8 @@ snapshots:
 			"hasBin": true,
 		},
 
-		"nodemailer@11.3.0": {
-			"integrity": "sha512-00pNn/8K3BI7rff7NzXkxNfzZ5c9mjqgsgQ0nzRzTE9IvrZgTwxWwrB8SRTdKnsH+vtmcQIRo2e9f+xlx088jA==",
+		"nodemailer@11.4.0": {
+			"integrity": "sha512-QBKGdTjfrPZQaqVYiq8fORsH4/kDb3gSoYtARkD0RPTP51OXm1eZdWW1lBapbTpHWq5vQrrL7vj60O3fYZzUSw==",
 			"engines": {"node": ">=20.0.0"},
 		},
 
