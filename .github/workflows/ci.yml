@@ -46,7 +46,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Lint code
-        run: pnpm exec biome lint .
+        run: pnpm exec biome check .
 
       - name: Validate Prisma contract and generated artifacts
         run: |

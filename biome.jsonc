@@ -49,7 +49,7 @@
       "correctness": {
         "useParseIntRadix": "off",
         "noComponentHookFactories": "off",
-        "noUnusedVariables": "off"
+        "noUnusedVariables": "on"
       },
       "a11y": {
         "noSvgWithoutTitle": "off",
