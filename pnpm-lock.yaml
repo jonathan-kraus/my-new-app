@@ -310,7 +310,7 @@ snapshots:
 				"tailwindcss": "4.3.5",
 				"ts-morph": "29.1.1",
 				"ts-node": "10.9.2",
-				"tsx": "4.23.17",
+				"tsx": "4.23.18",
 				"tw-animate-css": "1.5.0",
 				"typescript": {
 					"specifier": "npm:@typescript/typescript6@^6.0.2",
@@ -1993,7 +1993,7 @@ snapshots:
 					"below": true,
 				},
 				"tsx": {
-					"version": "4.23.17",
+					"version": "4.23.18",
 					"below": true,
 				},
 				"typescript": {
@@ -8294,7 +8294,7 @@ snapshots:
 					"below": true,
 				},
 				"tsx": {
-					"version": "4.23.17",
+					"version": "4.23.18",
 					"below": true,
 				},
 				"typescript": {
@@ -9577,7 +9577,7 @@ snapshots:
 				},
 				"tsx": {
 					"specifier": "*",
-					"version": "4.23.17",
+					"version": "4.23.18",
 					"optional": true,
 				},
 				"typescript": {
@@ -9621,8 +9621,8 @@ snapshots:
 			"integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==",
 		},
 
-		"tsx@4.23.17": {
-			"integrity": "sha512-faOh522HpBkBeqFaKEQfMjSXxikQ/VT5e61M37lAh9aUdyApbjDhN1Ccw/Tq7U+R1nP2w+G32mtDGx0MNR54VA==",
+		"tsx@4.23.18": {
+			"integrity": "sha512-nnoZb/d0N0Ix36f3lezKPIpiT2LGhUkEHuxApoHhHr4O6qujuljcjdTKmkqPFUAUABUn5pT0BArUZVPMKDK5Wg==",
 			"engines": {"node": ">=18.0.0"},
 			"hasBin": true,
 			"dependencies": {
@@ -9956,7 +9956,7 @@ snapshots:
 				},
 				"tsx": {
 					"specifier": "^4.8.1",
-					"version": "4.23.17",
+					"version": "4.23.18",
 					"optional": true,
 				},
 				"yaml": {
