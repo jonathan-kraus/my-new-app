@@ -310,7 +310,7 @@ snapshots:
 				"tailwindcss": "4.3.5",
 				"ts-morph": "29.1.1",
 				"ts-node": "10.9.2",
-				"tsx": "4.23.16",
+				"tsx": "4.23.17",
 				"tw-animate-css": "1.5.0",
 				"typescript": {
 					"specifier": "npm:@typescript/typescript6@^6.0.2",
@@ -1993,7 +1993,7 @@ snapshots:
 					"below": true,
 				},
 				"tsx": {
-					"version": "4.23.16",
+					"version": "4.23.17",
 					"below": true,
 				},
 				"typescript": {
@@ -6406,6 +6406,10 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
+				"@types/supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -8290,7 +8294,7 @@ snapshots:
 					"below": true,
 				},
 				"tsx": {
-					"version": "4.23.16",
+					"version": "4.23.17",
 					"below": true,
 				},
 				"typescript": {
@@ -9261,6 +9265,14 @@ snapshots:
 					"specifier": "*",
 					"optional": true,
 				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"@types/react": {
 					"specifier": "*",
 					"version": "19.3.4",
@@ -9565,7 +9577,7 @@ snapshots:
 				},
 				"tsx": {
 					"specifier": "*",
-					"version": "4.23.16",
+					"version": "4.23.17",
 					"optional": true,
 				},
 				"typescript": {
@@ -9609,8 +9621,8 @@ snapshots:
 			"integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==",
 		},
 
-		"tsx@4.23.16": {
-			"integrity": "sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==",
+		"tsx@4.23.17": {
+			"integrity": "sha512-faOh522HpBkBeqFaKEQfMjSXxikQ/VT5e61M37lAh9aUdyApbjDhN1Ccw/Tq7U+R1nP2w+G32mtDGx0MNR54VA==",
 			"engines": {"node": ">=18.0.0"},
 			"hasBin": true,
 			"dependencies": {
@@ -9944,7 +9956,7 @@ snapshots:
 				},
 				"tsx": {
 					"specifier": "^4.8.1",
-					"version": "4.23.16",
+					"version": "4.23.17",
 					"optional": true,
 				},
 				"yaml": {
