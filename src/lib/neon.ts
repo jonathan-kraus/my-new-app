@@ -1,5 +1,5 @@
 // src\lib\neon.ts
-import { NeonPostgrestClient } from "@neondatabase/postgrest-js";
+import { NeonPostgrestClient } from "@neon/postgrest-js";
 
 export function neon() {
   return new NeonPostgrestClient({
