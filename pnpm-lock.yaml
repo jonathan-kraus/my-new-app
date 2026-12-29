@@ -249,7 +249,7 @@ snapshots:
 				"input-otp": "1.5.0",
 				"lucide-react": "1.96.0",
 				"luxon": "3.7.2",
-				"mailparser": "3.15.15",
+				"mailparser": "3.15.16",
 				"next": "16.5.3",
 				"next-auth": "5.0.0-beta.32",
 				"next-themes": "0.4.6",
@@ -263,7 +263,7 @@ snapshots:
 				"react-email": "6.11.23",
 				"react-hook-form": "7.94.0",
 				"react-hot-toast": "2.6.1",
-				"react-resizable-panels": "4.28.1",
+				"react-resizable-panels": "4.28.2",
 				"recharts": "3.11.3",
 				"resend": "6.51.2",
 				"semver": "7.8.6",
@@ -302,7 +302,7 @@ snapshots:
 				"@vitest/ui": "5.1.2",
 				"dotenv": "18.0.10",
 				"husky": "9.1.7",
-				"js-yaml": "5.6.1",
+				"js-yaml": "5.6.2",
 				"prisma": "8.0.1",
 				"tailwindcss": "4.3.5",
 				"ts-morph": "29.1.1",
@@ -7292,8 +7292,8 @@ snapshots:
 			"integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==",
 		},
 
-		"js-yaml@5.6.1": {
-			"integrity": "sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==",
+		"js-yaml@5.6.2": {
+			"integrity": "sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==",
 			"hasBin": true,
 			"dependencies": {
 				"argparse": "3.0.5",
@@ -7533,8 +7533,8 @@ snapshots:
 			},
 		},
 
-		"mailparser@3.15.15": {
-			"integrity": "sha512-8wgpiP8CDFm0CW2ru7hlOpWaQRPhEr8NQbKTBJXzaVmyoO800M66O6tJLgwqgjV33hOBBM/xvbfz/x/CdKNFbQ==",
+		"mailparser@3.15.16": {
+			"integrity": "sha512-Lfi45oOnfGxCZNHS6zUg5Pi29UOn5PyOGKlaCKHCDKTD/KpmwWlwcmD7KlvRbwu6UQs1dBe25SYbMT/i3FQgIA==",
 			"engines": {"node": ">=20.0.0"},
 			"dependencies": {
 				"@zone-eu/mailsplit": "5.4.33",
@@ -8596,8 +8596,8 @@ snapshots:
 			},
 		},
 
-		"react-resizable-panels@4.28.1": {
-			"integrity": "sha512-MhZDec3uecjpBppPfxTWovfVNHXaH4mojLmoOPUIjqvo/KHTyRa9xpXM9PbPIRRaaRj7z5cSPVqKViZI1aK6tA==",
+		"react-resizable-panels@4.28.2": {
+			"integrity": "sha512-Pb8LJPjQnlGwk5BOQvZkFewcme5II+uonn8toIoaAF298b7I2eUts26qvqszhqF0FuFNqUu/e6pSLyHyu+UVaA==",
 			"peerDependencies": {
 				"@types/react": {
 					"specifier": "^18.2.6 || ^19.0.0",
