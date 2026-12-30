@@ -55,7 +55,7 @@ export async function enrichContext(req: Request) {
   // Deployment metadata
   const deploymentId = process.env.VERCEL_DEPLOYMENT_ID ?? "local-dev";
 
-  const buildTimestamp = process.env.NEXT_PUBLIC_BUILD_TIMESTAMP ?? "unknown";
+  const buildTimestamp = process.env.BUILD_TIME ?? "unknown";
 
   const gitCommit = process.env.NEXT_PUBLIC_GIT_COMMIT ?? "unknown";
 
