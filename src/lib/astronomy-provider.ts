@@ -9,7 +9,7 @@ export async function fetchAstronomyMultiDay(
 ) {
   const start = new Date();
   const end = addDays(start, days - 1);
-  const built = await staticUniversalContext("ASTRONOMY_PROVIDER");
+  const built = staticUniversalContext("ASTRONOMY_PROVIDER");
   let jei = 0;
   await logj({
     domain: "astronomy",
