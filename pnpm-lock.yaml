@@ -305,7 +305,7 @@ snapshots:
 				"@vitest/ui": "5.1.2",
 				"dotenv": "18.0.10",
 				"husky": "9.1.7",
-				"js-yaml": "5.6.2",
+				"js-yaml": "5.7.0",
 				"prisma": "8.0.2",
 				"tailwindcss": "4.3.5",
 				"ts-morph": "29.1.1",
@@ -6375,6 +6375,10 @@ snapshots:
 			"integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
 			"engines": {"node": ">=6.0"},
 			"peerDependencies": {
+				"@types/supports-color": {
+					"specifier": "*",
+					"optional": true,
+				},
 				"supports-color": {
 					"specifier": "*",
 					"version": "7.2.0",
@@ -7244,8 +7248,8 @@ snapshots:
 			"integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==",
 		},
 
-		"js-yaml@5.6.2": {
-			"integrity": "sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==",
+		"js-yaml@5.7.0": {
+			"integrity": "sha512-CA3rknHSGShsUUTKqxYOFiED5LyEVufr5trNeTW7N3Ex+blpzZ4q7z0Ltqal0mZBoJYpWr++A89Rz6JSTPTaEg==",
 			"hasBin": true,
 			"dependencies": {
 				"argparse": "3.0.5",
@@ -9186,6 +9190,14 @@ snapshots:
 			"engines": {"node": ">= 12.0.0"},
 			"peerDependencies": {
 				"@babel/core": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel-plugin-macros": {
+					"specifier": "*",
+					"optional": true,
+				},
+				"@types/babel__core": {
 					"specifier": "*",
 					"optional": true,
 				},
