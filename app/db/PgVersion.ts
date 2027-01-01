@@ -15,7 +15,7 @@ export async function getPostgresVersion(req: Request) {
     level: "info",
     message: "Retrieving Postgres version from Neon (PGVersion.ts)",
     file: "app/db/PgVersion.ts",
-    line: 14,
+    line: 13,
     payload: { jei: jei },
     meta: { built: { ...built, eventIndex: ++jei } },
   });

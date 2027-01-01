@@ -30,7 +30,7 @@ export default async function GitHubPage() {
     level: "info",
     message: `fetchGitHubEvents returned ${events.length} events`,
     file: "app/github/page.tsx",
-    line: 27,
+    line: 28,
     payload: {
       eventCount: events.length,
     },

@@ -27,7 +27,7 @@ export function normalizeGitHubEvent(
     level: "info",
     message: `Github normalize event - ${event}`,
     file: "src/lib/github/normalize/index.ts",
-    line: 26,
+    line: 25,
     payload: { repo: repo, event: event },
     meta: { built: { ...built, eventIndex: ++jei } },
   });

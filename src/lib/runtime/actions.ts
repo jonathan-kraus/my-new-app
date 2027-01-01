@@ -19,7 +19,7 @@ async function failure(error: unknown): Promise<RuntimeActionResult> {
     level: "error",
     message: "Runtime settings operation failed",
     file: "src/lib/runtime/actions.ts",
-    line: 16,
+    line: 17,
     payload: { error },
     meta: { built: { ...built, eventIndex: ++jei } },
   });
@@ -40,7 +40,7 @@ export async function saveRuntimeSetting(
       level: "info",
       message: "Runtime settings succeeded",
       file: "src/lib/runtime/actions.ts",
-      line: 37,
+      line: 38,
       payload: { error: false },
       meta: { built: { ...built, eventIndex: ++jei } },
     });

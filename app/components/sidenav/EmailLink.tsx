@@ -19,7 +19,7 @@ export function EmailSideNavLink() {
           level: "warn",
           message: "Email test blocked: no active session",
           file: "app/components/sidenav/EmailLink.tsx",
-          line: 13,
+          line: 17,
           payload: {},
           meta: { built: { eventIndex: ++jei } },
         });
@@ -32,7 +32,7 @@ export function EmailSideNavLink() {
         level: "info",
         message: "Email test clicked",
         file: "app/components/sidenav/EmailLink.tsx",
-        line: 26,
+        line: 30,
         payload: { data },
         meta: { built: { eventIndex: ++jei } },
       });
@@ -63,7 +63,7 @@ export function EmailSideNavLink() {
         level: "error",
         message: "Failed to send test email",
         file: "app/components/sidenav/EmailLink.tsx",
-        line: 56,
+        line: 61,
         payload: { error: String(err) },
         meta: { built: { eventIndex: ++jei } },
       });

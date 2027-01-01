@@ -276,7 +276,7 @@ async function GETHandler(req: Request) {
       level: "info",
       message: "Environment -- Expanded environment payload",
       file: "app/api/environment/route.ts",
-      line: 275,
+      line: 274,
       payload,
       meta: { built: { ...built, eventIndex: ++jei } },
     });

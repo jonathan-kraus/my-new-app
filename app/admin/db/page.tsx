@@ -15,7 +15,7 @@ export default async function DashboardPage() {
     level: "info",
     message: "Fetched DB overview and history",
     file: "app/admin/db/page.tsx",
-    line: 12,
+    line: 13,
     payload: { tablesCount: tables.length, historyCount: history.length },
     meta: { built: { ...built, eventIndex: ++jei } },
   });

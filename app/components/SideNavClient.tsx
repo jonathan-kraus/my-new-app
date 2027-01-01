@@ -104,7 +104,7 @@ export default function SideNavClient({
       level: "info",
       message: `🧭 in SideNav ${pathname}`,
       file: "app/components/SideNavClient.tsx",
-      line: 101,
+      line: 102,
       payload: {
         version: formattedVersion,
         activations,

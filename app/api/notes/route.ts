@@ -158,7 +158,7 @@ const PUTHandler = withLogging(async (req: Request) => {
     level: "info",
     message: "🎶 Notes PUT started 🎶",
     file: "app/api/notes/route.ts",
-    line: 155,
+    line: 156,
     payload: {
       N3,
       userId: session?.user?.id ?? undefined,
@@ -211,7 +211,7 @@ const PUTHandler = withLogging(async (req: Request) => {
       level: "info",
       message: `🎶 Note updated - ${updatedNote?.title} 🎶`,
       file: "app/api/notes/route.ts",
-      line: 206,
+      line: 209,
       payload: {
         noteId: id,
         title: updatedNote?.title,
@@ -231,7 +231,7 @@ const PUTHandler = withLogging(async (req: Request) => {
       level: "error",
       message: `Notes PUT failed with error: ${msg}`,
       file: "app/api/notes/route.ts",
-      line: 224,
+      line: 229,
       payload: {
         error: msg,
       },
@@ -251,7 +251,7 @@ const DELETEHandler = withLogging(async (req: Request) => {
     level: "info",
     message: "🎶 Notes DELETE started 🎶",
     file: "app/api/notes/route.ts",
-    line: 244,
+    line: 249,
     payload: {
       some: "data",
     },
@@ -289,7 +289,7 @@ const DELETEHandler = withLogging(async (req: Request) => {
       level: "info",
       message: "Note deleted",
       file: "app/api/notes/route.ts",
-      line: 282,
+      line: 287,
       payload: { title: noteToDelete?.title, userEmail: email },
       meta: { built: { ...built, eventIndex: ++jei } },
     });
@@ -302,7 +302,7 @@ const DELETEHandler = withLogging(async (req: Request) => {
       level: "error",
       message: `Notes DELETE failed with error: ${msg}`,
       file: "app/api/notes/route.ts",
-      line: 295,
+      line: 300,
       payload: {
         error: msg,
       },

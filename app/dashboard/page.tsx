@@ -176,7 +176,7 @@ export default async function DashboardPage() {
       level: "info",
       message: `Built ${toolEntries.length} tool entries`,
       file: "app/dashboard/page.tsx",
-      line: 175,
+      line: 174,
       payload: {
         count: toolEntries.length,
         elapsed: toolElapsed,
@@ -243,7 +243,7 @@ export default async function DashboardPage() {
             level: "info",
             message: `Verified ${verifyNames.length} tool versions`,
             file: "app/dashboard/page.tsx",
-            line: 242,
+            line: 241,
             payload: { count: verifyNames.length },
             meta: { built: { ...built, eventIndex: ++jei } },
           });
@@ -258,7 +258,7 @@ export default async function DashboardPage() {
           level: "info",
           message: `New Version ${name} →→ ${version}`,
           file: "app/dashboard/page.tsx",
-          line: 257,
+          line: 256,
           payload: {
             name,
             baseName,
@@ -299,7 +299,7 @@ export default async function DashboardPage() {
     level: "info",
     message: "Database sync complete",
     file: "app/dashboard/page.tsx",
-    line: 298,
+    line: 297,
     payload: {
       elapsed: dbElapsed,
       toCreate: toolEntries.length > 0 ? "batched" : "skipped",
@@ -320,7 +320,7 @@ export default async function DashboardPage() {
     level: "info",
     message: "Dashboard page render complete",
     file: "app/dashboard/page.tsx",
-    line: 319,
+    line: 318,
     payload: {
       total: totalElapsed,
       phases: {

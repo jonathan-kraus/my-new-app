@@ -16,7 +16,7 @@ export default async function ProfilePage() {
     level: "info",
     message: "Profile page loaded",
     file: "app/profile/page.tsx",
-    line: 13,
+    line: 14,
     payload: {
       data: "data",
       AUTH_URL: process.env.AUTH_URL,

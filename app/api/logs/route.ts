@@ -59,7 +59,7 @@ async function POSTHandler(req: NextRequest) {
       level: level ?? "info",
       message: message ?? "Client log",
       file: "app/api/logs/route.ts",
-      line: 53,
+      line: 57,
       payload: payload ?? {},
       meta: { built: { ...built, eventIndex: ++jei } },
     });

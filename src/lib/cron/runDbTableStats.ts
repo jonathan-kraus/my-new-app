@@ -153,7 +153,7 @@ export async function runDbTableStats(_ctx: {
     level: "info",
     message: "dbTables cron completed",
     file: "src/lib/cron/runDbTableStats.ts",
-    line: 154,
+    line: 151,
     payload: {
       tables: tablesProcessed,
       durationMs: Date.now() - start,

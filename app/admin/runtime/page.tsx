@@ -46,7 +46,7 @@ export default async function RuntimeAdminPage() {
     level: "info",
     message: `** Runtime Admin Page **`,
     file: "app/admin/runtime/page.tsx",
-    line: 41,
+    line: 44,
     payload: {
       lastsent: lastSent,
       throttle: throttle,

@@ -30,7 +30,7 @@ export async function logDashboardAstronomy(snapshot: unknown) {
     level: "info",
     message: "Dashboard Astronomy snapshot",
     file: "src/lib/dashboard.ts",
-    line: 27,
+    line: 28,
     payload: { some: "data1", snapshot },
     meta: { built: { ...built, eventIndex: ++jei } },
   });
@@ -50,7 +50,7 @@ export async function getDashboardData(): Promise<DashboardData> {
     level: "info",
     message: "Dashboard Vercel deployments initial call",
     file: "src/lib/dashboard.ts",
-    line: 47,
+    line: 48,
     payload: {
       vercelResultOk: vercelResult.ok,
       vercelRaw: vercel,

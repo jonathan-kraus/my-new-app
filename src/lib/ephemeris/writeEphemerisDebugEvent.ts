@@ -90,7 +90,7 @@ export async function writeEphemerisDebugEvent(data: DebugEventInput) {
     level: "info",
     message: "Wrote ephemeris end debug event",
     file: "src/lib/ephemeris/writeEphemerisDebugEvent.ts",
-    line: 89,
+    line: 88,
     payload: { receivedAt: row.raw, rowid: row.id },
     meta: { built: { ...built, eventIndex: ++jei } },
   });

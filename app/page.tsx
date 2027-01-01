@@ -146,7 +146,7 @@ export default async function HomePage() {
       level: "error",
       message: "forecastRes.json() failed",
       file: "app/page.tsx",
-      line: 145,
+      line: 144,
       payload: {
         error: String(err),
         body: raw,
@@ -176,7 +176,7 @@ export default async function HomePage() {
       level: "error",
       message: "gitRes.json() failed",
       file: "app/page.tsx",
-      line: 177,
+      line: 174,
       payload: {
         error: String(err),
         body: raw,
@@ -205,7 +205,7 @@ export default async function HomePage() {
     level: "info",
     message: "Dashboard timing",
     file: "app/page.tsx",
-    line: 207,
+    line: 203,
     payload: {
       dashboardDurationMs: dashboardEnd - dashboardStart,
       sessionDurationMs: sessionEnd - sessionStart,
